@@ -60,6 +60,10 @@ brew install lprsrts/tap/fringe-cli        # the command-line tool
 Or download the DMG from [Releases](https://github.com/lprsrts/fringe/releases).
 It's signed and notarized, and works offline.
 
+Fringe is also on the [Mac App Store](https://apps.apple.com/app/id6835856633).
+That version updates only after Apple's review, so it can be a release or two
+behind the DMG and Homebrew.
+
 `fringe-cli` also runs on Linux and Windows: from 0.4.0, each release has
 archives for both. See [Installation](https://github.com/lprsrts/fringe/wiki/Installation)
 for the details.
