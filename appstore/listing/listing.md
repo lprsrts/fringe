@@ -10,7 +10,7 @@ Connect limits).
 |---|---|---|
 | Name | 19 | 30 |
 | Subtitle | 28 | 30 |
-| Promotional Text | 163 | 170 |
+| Promotional Text | 160 | 170 |
 | Description | 3167 | 4000 |
 | Keywords | 97 bytes | 100 bytes |
 | App Review Notes | 1550 | 4000 |
@@ -21,8 +21,10 @@ Policy, Support and Marketing URLs below point at fringe.lprsrts.com and are 404
 then.
 
 The version in App Store Connect must match the build's `CFBundleShortVersionString`,
-which is 0.3.0 for build 99 (from `Cargo.toml`), not 1.0. Version 0.2.0 (build 88) was
-the first submission; 0.3.0 can be added as a new version once 0.2.0 is approved.
+which is 0.4.1 for build 126 (from `Cargo.toml`), not 1.0. Version 0.2.0 (build 88) was
+the first version on the store. Builds 99 and 100 (0.3.0) were uploaded but never
+submitted; 0.4.1 replaces them. The Mac app is the same as in 0.3.0 (0.4 added the
+web viewer and Linux and Windows CLI builds), so What's New lists the changes since 0.2.0.
 
 ## App Information (shared by all versions)
 
@@ -130,12 +132,12 @@ Connect does not ask. If it ever does: the app uses no encryption at all (no net
 no file encryption of its own), so "None of the algorithms mentioned above" / not
 subject to export documentation.
 
-## Version information (macOS App, 0.3.0)
+## Version information (macOS App, 0.4.1)
 
 ### Promotional Text
 
 ```text
-New in 0.3: twenty puzzles scored by a real solve, gold, silver, copper and aluminium with their true dispersion, point emitters, and detectors that measure power.
+Now with twenty puzzles scored by a real solve, gold, silver, copper and aluminium with their true dispersion, point emitters, and detectors that measure power.
 ```
 
 ### Description
@@ -211,7 +213,7 @@ simulator), none is a plural of another, and none is a trademark or a competitor
   `NSHumanReadableCopyright` in the build).
 - **What's New in This Version:** the block below.
 - **Routing App Coverage File:** not applicable (macOS).
-- **Build:** 99 (0.3.0).
+- **Build:** 126 (0.4.1), built from the v0.4.1 tag.
 - **Version release:** "Manually release this version" or "Automatically release",
   as the owner prefers.
 
