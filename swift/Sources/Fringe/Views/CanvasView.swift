@@ -28,10 +28,7 @@ struct CanvasView: View {
                 NoticeOverlay(model: model)
                     .padding(.top, 10)
             }
-            .background {
-                Color(white: 0.11)
-                    .ignoresSafeArea()
-            }
+            .background { CanvasBackdrop() }
             .contentShape(Rectangle())
             .gesture(dragGesture)
             .simultaneousGesture(magnifyGesture)
@@ -298,6 +295,18 @@ extension AppState {
             viewOverride = nil
         }
         endTracking(name)
+    }
+}
+
+/// The letterbox around the image. Under the toolbar only in the dark appearance, where
+/// it reads as the window's own chrome; in the light one it showed as a dark band between
+/// the light sidebar and inspector tops, so there the toolbar keeps the window's background.
+private struct CanvasBackdrop: View {
+    @Environment(\.colorScheme) private var colorScheme
+
+    var body: some View {
+        Color(white: 0.11)
+            .ignoresSafeArea(edges: colorScheme == .dark ? .all : [.horizontal, .bottom])
     }
 }
 
