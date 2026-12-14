@@ -219,8 +219,19 @@ simulator), none is a plural of another, and none is a trademark or a competitor
 
 ### Screenshots
 
-Upload `appstore/screenshots/01-*.png` … `05-*.png` in that order (2880 × 1800, no
-alpha, no text overlays; `appstore/screenshots/build.sh` regenerates them).
+Upload these six in this order (2880 × 1800, sRGB, no alpha;
+`appstore/screenshots/build.sh` regenerates them). Each shows the real app window,
+rendered offscreen and set on a calm background made from its own field image, with a
+short headline and one quieter line above it. Light and dark alternate.
+
+| # | File | Appearance | Headline / line under it |
+|---|---|---|---|
+| 1 | `01-lens-focus.png` | Dark | Watch a lens focus light / A Gaussian beam, solved in the time domain with FDTD |
+| 2 | `02-nanojet-solvers.png` | Light | Three solvers, checked against exact solutions / A photonic nanojet behind a glass cylinder, solved with finite elements |
+| 3 | `03-double-slit-phase.png` | Dark | Interference, in the phase of the field / Young’s double slit, solved with the method of moments |
+| 4 | `04-silver-dispersion.png` | Light | Real metals, with their dispersion / Gold, silver, copper and aluminium as Lorentz–Drude models |
+| 5 | `05-puzzle-xor.png` | Dark | Twenty puzzles, scored by a full solve / An XOR gate made of light, checked case by case |
+| 6 | `06-export.png` | Light | Export images up to 16384 pixels / PNG in any aspect ratio, animation frames and the complex field |
 
 ## App Review Information
 
