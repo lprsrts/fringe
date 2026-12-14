@@ -14,17 +14,18 @@ Connect limits).
 | Description | 3167 | 4000 |
 | Keywords | 97 bytes | 100 bytes |
 | App Review Notes | 1550 | 4000 |
-| What's New | 766 | 4000 |
+| What's New | 850 | 4000 |
 
 Before submitting, deploy the site (`site/`, see `site/wrangler.jsonc`): the Privacy
 Policy, Support and Marketing URLs below point at fringe.lprsrts.com and are 404 until
 then.
 
 The version in App Store Connect must match the build's `CFBundleShortVersionString`,
-which is 0.4.1 for build 126 (from `Cargo.toml`), not 1.0. Version 0.2.0 (build 88) was
-the first version on the store. Builds 99 and 100 (0.3.0) were uploaded but never
-submitted; 0.4.1 replaces them. The Mac app is the same as in 0.3.0 (0.4 added the
-web viewer and Linux and Windows CLI builds), so What's New lists the changes since 0.2.0.
+which is 0.4.2 for build 138 (from `Cargo.toml`), not 1.0. Version 0.2.0 (build 88) was
+the first version on the store. Builds 99 and 100 (0.3.0) and build 126 (0.4.1) were
+uploaded but never submitted; 0.4.2 replaces them. The Mac app is 0.3.0 plus a fix for
+the toolbar in light mode (0.4 added the web viewer and Linux and Windows CLI builds), so
+What's New lists the changes since 0.2.0.
 
 ## App Information (shared by all versions)
 
@@ -132,7 +133,7 @@ Connect does not ask. If it ever does: the app uses no encryption at all (no net
 no file encryption of its own), so "None of the algorithms mentioned above" / not
 subject to export documentation.
 
-## Version information (macOS App, 0.4.1)
+## Version information (macOS App, 0.4.2)
 
 ### Promotional Text
 
@@ -194,6 +195,7 @@ Fringe runs on your Mac with no account and no network access, and collects no d
 • Detectors that measure the power crossing a line.
 • Two new templates: a pair of silver nanocylinders, and an emitter at the focus of a concave mirror.
 • The canvas now draws the field on the GPU. Fringe uses almost no CPU while idle, and animating the phase takes a few percent of one core instead of several cores.
+• In light mode, the toolbar above the canvas is light like the rest of the window.
 ```
 
 ### Keywords
@@ -213,7 +215,7 @@ simulator), none is a plural of another, and none is a trademark or a competitor
   `NSHumanReadableCopyright` in the build).
 - **What's New in This Version:** the block below.
 - **Routing App Coverage File:** not applicable (macOS).
-- **Build:** 126 (0.4.1), built from the v0.4.1 tag.
+- **Build:** 138 (0.4.2), built from the v0.4.2 tag.
 - **Version release:** "Manually release this version" or "Automatically release",
   as the owner prefers.
 
